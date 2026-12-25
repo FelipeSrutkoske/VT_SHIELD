@@ -1,6 +1,6 @@
 # VT_SHIELD V1.1
 
-Extensao Chromium para verificacao de URLs via VirusTotal API.
+Extensao Chromium para verificacao de URLs atraves da API VirusTotal.
 
 ## Instalacao (Modo Desenvolvedor)
 
